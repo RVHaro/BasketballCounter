@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    background-color: #1B244A;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: #EEEEEE;
+    line-height: 35.9px;
+}
+
+h3{
+    font-weight: bold;
+    font-size: 40px;  
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+}
+
+.counter-box{
+    width: 155px;
+    height: 120px;
+    background-color: #080001;
+    color: #F94F6D;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 90px;
+    line-height: 126.7px;
+}
+
+/*-------------------------- BUTTONS------------ */
+button{
+    width: 45px;
+    height: 45px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border: 1px solid #9AABD8;
+    color: #9AABD8;
+    border-radius: 5px;
+    background-color:#1B244A;
+    margin-top: 20px;
+    font-size: 18px;
+    padding: 0;
+}
+
+#btn-newgame{
+    width: 255px;
+    height: 75px;
+    color: #F94F6D;
+    font-size: 40px;
+}
+
+.highlight{
+    border-color: greenyellow;
+}
